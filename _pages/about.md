@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a fourth-year CS PhD candidate at Vanderbilt University, advised by Dr. Jie Ying Wu at [MAPLE Lab](https://vu-maple-lab.github.io), where we develop algorithms and systems for robot-assisted surgery. From 2025 to 2026, I did my PhD research as an AI Research Intern at Intuitive Surgical, Inc. There I built surgical vision foundation models and brought them into policy learning on the da Vinci surgical robot. I plan to defend my dissertation in spring 2027, and in summer 2027 I will join **Amazon Robotics** as an Applied Scientist, working on foundation models for robots.
+I am a fourth-year CS PhD candidate at Vanderbilt University, advised by Dr. Jie Ying Wu at [MAPLE Lab](https://vu-maple-lab.github.io), where we develop algorithms and systems for robot-assisted surgery. From 2025 to 2026, I did my PhD research as an AI Research Intern at Intuitive Surgical, Inc. There I built surgical vision foundation models and brought them into policy learning on the da Vinci surgical robot. I plan to defend my dissertation in spring 2027, and in summer 2027 I will join Amazon Robotics as an Applied Scientist, working on foundation models for robots.
 
 My research is in computer vision and robot learning for surgical robotics. I focus on helping robots understand the scenes they act in, both visually (2D) and spatially (3D). My work follows three connected directions:
 
